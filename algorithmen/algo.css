@@ -1,0 +1,12 @@
+@import url("../rslearn/rslearn.css");
+/* Farben der App «RD Algorithmen +» */
+:root{--petrol:#254061;--petrol-dark:#1b3150;--yellow:#c6d9f1}
+@media (prefers-color-scheme: dark){a{color:#9cc0ea}.section-title,.legal h1,.legal h2{color:#9cc0ea!important}}
+.intern{display:inline-flex;align-items:center;gap:8px;background:#c00000;color:#fff;font-weight:700;border-radius:999px;padding:4px 14px;font-size:.85rem;letter-spacing:.02em}
+.hero-bar{position:sticky;top:0;z-index:100;background:var(--petrol);color:#fff}
+.hero-bar .hero-nav{padding-top:14px;padding-bottom:14px}
+@media (max-width:760px){.hero-bar .hero-nav{padding-top:8px;padding-bottom:8px;gap:4px}.hero-bar .hero-nav nav{gap:4px 12px}.hero-bar .hero-nav a{font-size:.82rem}}
+.rds{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
+.rds span{background:rgba(255,255,255,.14);border-radius:999px;padding:2px 11px;font-size:.85rem}
+.note.red{border-left:5px solid #c00000}
+main .cards{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
