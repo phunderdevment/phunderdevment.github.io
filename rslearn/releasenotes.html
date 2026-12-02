@@ -102,18 +102,170 @@
 <main><div class="wrap legal">
 
   <h1>Release Notes</h1>
-  <p class="stand">Stand: 29. Oktober 2026 · aktuelle Version 2.0.0</p>
+  <p class="stand">Stand: Dezember 2026 · aktuelle Version 2.1.0</p>
 
   <p>Was sich mit jeder Version geändert hat. Zuoberst steht jeweils das Wichtigste in Alltagssprache – die technischen Einzelheiten lassen sich darunter aufklappen, wer mag.</p>
 
-  <!-- ===================== 2.0.0 ===================== -->
+  <!-- ===================== 2.1.0 ===================== -->
   <div class="version aktuell">
     <div class="vkopf">
-      <h2 class="vnr">2.0.0</h2>
-      <span class="vdatum">Android, iPhone, iPad, Windows und Mac · 29. Oktober 2026</span>
+      <h2 class="vnr">2.1.0</h2>
+      <span class="vdatum">Android, iPhone, iPad, Windows und Mac · Dezember 2026</span>
     </div>
     <div class="marken">
       <span class="marke m-aktuell">Aktuell</span>
+      <span class="marke m-plattform">Android</span>
+      <span class="marke m-wartet">iPhone / iPad · Prüfung ausstehend</span>
+      <span class="marke m-plattform">Windows</span>
+      <span class="marke m-plattform">Mac</span>
+    </div>
+
+    <div class="wichtig">
+      <h3>Das Wichtigste</h3>
+      <ul class="punkte">
+        <li><b>Neu: EKG-Fragen.</b>
+          Für die EKG-Prüfung im Februar. Eine EKG-Frage zeigt ein EKG aus dem Lernpaket und
+          stellt darunter mehrere Teilfragen – bei den sechs medi-Beurteilungsschritten etwa
+          eine je Schritt, am Schluss die Diagnose. <b>Jede Teilfrage zählt einzeln:</b> Wer
+          fünf von sechs Schritten richtig hat, bekommt fünf Punkte und nicht null. Dazu gibt
+          es eine zweite Frageart, bei der du die sechs Schritte aus dem Kopf hinschreibst.
+          Zum Zählen lässt sich das EKG antippen und bis zum Zehnfachen vergrössern – mit zwei
+          Fingern oder über die Knöpfe am unteren Rand, damit es auch mit der Maus geht.
+          Gemessen wird von Hand, ohne Hilfsmittel in der App – das ist der Sinn der Übung.
+          <b>Die EKGs und die Fragen kommen im Lernpaket</b>, nicht aus der App. Nach dem
+          Update ist davon also noch nichts zu sehen; sobald das EKG-Lernpaket in der
+          Bibliothek liegt, erscheinen die Fragen.</li>
+        <li><b>Neu: Keine tägliche Erinnerung mehr, wenn keine Prüfung ansteht.</b>
+          Bisher kam sie jeden Tag, auch wenn der nächste Termin Monate weg war – und das
+          verleitet dazu, sie ganz abzuschalten. Jetzt meldet sie sich erst, wenn eine Prüfung
+          näher rückt. Die Vorlaufzeit steht unter <em>Einstellungen → Erinnerung</em> und ist
+          auf vier Wochen voreingestellt.</li>
+        <li><b>Neu: eine anonyme Nutzungsstatistik – und dafür «Dein Jahr mit RS:Learn@medi».</b>
+          Die App zählt, wie oft und wie lange sie benutzt wird, jeden beendeten Prüfungsdurchgang mit Anzahl
+          und Dauer, bei Paketen aus der Bibliothek deren Kennung, das Betriebssystem und die App-Version. Dafür siehst du unter <em>Einstellungen → Info &amp; Rechtliches</em>
+          deine eigenen Zahlen und einen Vergleich mit allen anderen (ab dem fünften App-Start).
+          <b>Was nicht hinausgeht:</b> dein Name, dein Benutzername, deine Fragen, Antworten, Punkte und Noten –
+          nichts aus dem <b>Inhalt</b> deiner Prüfungen. In den Statistikdaten wird die IP-Adresse nicht gespeichert.</li>
+        <li><b>Die Statistik ist voreingestellt an und jederzeit abschaltbar.</b>
+          Beim ersten Start nach dem Update liest du einmal, was gezählt wird, mit dem Schalter gleich daneben.
+          Später unter <em>Einstellungen → Info &amp; Rechtliches</em>. Abschalten löscht die bereits
+          übertragenen Zahlen deines Geräts auf dem Server – deine eigenen Zahlen zählt die App weiter,
+          nur für dich. Wer den Datenabgleich benutzt, hat es auf allen seinen Geräten aus.</li>
+        <li><b>Die Datenschutzerklärung ist entsprechend erweitert</b> (Ziffer 8) – und der Satz
+          «kein Tracking» in der App ist einem genauen Abschnitt gewichen. Siehe
+          <a href="datenschutz.html">Datenschutzerklärung</a>.</li>
+      
+        <li class="fix"><b>Behoben: Der Einrichtungsassistent liess sich auf manchen Geräten nicht beenden.</b>
+          Nach dem Schritt zur KI-Bewertung sprang er zurück zum Bibliothekszugang – und von dort im Kreis.
+          Betroffen war, wer keinen vollständigen Bibliothekszugang hinterlegt hatte; auf dem Handy
+          desselben Nutzers lief es, auf dem Tablet nicht. Die Regel «steht ‚Fertig‘ gemerkt, davor ist aber
+          noch etwas offen → zum ersten offenen Schritt» ist als <em>Einstiegsregel</em> gedacht, wurde aber bei
+          jeder Neuzeichnung erneut angewendet. Jetzt entscheidet sie einmal beim Aufgehen, und «Weiter»
+          führt verlässlich weiter.</li>
+        <li class="fix"><b>Behoben: «Einrichtung überspringen» lag hinter der Navigationsleiste.</b>
+          Auf Geräten mit Leiste am unteren Rand – vor allem Tablets – war der Knopf halb verdeckt und
+          liess sich nicht antippen. Der Assistent hält nun den vom System beanspruchten Rand frei.</li>
+        <li class="fix"><b>Behoben: Auf PC und Mac stürzte das Laden eigener Lernpakete ab.</b>
+          Wer unter <em>Lernpaket hinzufügen</em> eine Datei vom Rechner wählen wollte, bekam statt des
+          Dateifensters einen Abbruch. Dasselbe betraf das Exportieren. Beide Dialoge laufen jetzt auf dem
+          von JetBrains dafür vorgesehenen Weg und blockieren die App nicht mehr.</li></ul>
+    </div>
+
+    <details class="technik">
+      <summary>Technische Einzelheiten</summary>
+      <div class="inhalt">
+        <ul>
+          <li>Android <code>versionCode</code> 17, iOS <code>CURRENT_PROJECT_VERSION</code> 17. Die Mindestversionen bleiben unverändert (1.7.0).</li>
+          <li><strong>Die App kennt keine Rhythmen und zeichnet keine Kurven.</strong> Ein EKG
+            ist eine Abbildung im Lernpaket, die Teilfragen und ihre Lösungen stehen im Paket,
+            die Erklärung steht im Paket. Das ist der Punkt: So lässt sich eine Frage oder ein
+            Bild berichtigen, ohne dass jemand die App aktualisieren muss – und eine falsche
+            Angabe trifft nicht gleich die ganze Klasse. Hier lag zwischenzeitlich ein
+            Rechenwerk, das vierzehn Rhythmen aus einem Herzvektor erzeugte; das war Lehrstoff
+            in der App und ist wieder draussen.</li>
+          <li><strong>Zwei neue Fragearten</strong> (<code>ekg</code> und
+            <code>ekg_schritte</code>) samt Bewertung, Prüfung beim Einlesen und Punktevorgaben.
+            Die Vorgabe ist bei beiden «ein Punkt je Teilfrage» statt eines Punktes für die
+            ganze Frage – sonst gäben zwei von sechs richtigen Schritten nach dem Abrunden auf
+            halbe Punkte null. 31 Tests decken die beiden Typen ab, darunter: eine Teilfrage
+            ohne hinterlegte Lösung darf keinen Punkt fürs Nichtstun geben, eine EKG-Frage ohne
+            Bild fliegt aus dem Paket, und ein mitgeschriebener Rechenweg («300 : 4 = 75») gilt
+            als richtig.</li>
+          <li><strong>Eine Teilfrage nach der Frequenz lässt eine Abweichung zu</strong> – wie
+            viel, bestimmt das Lernpaket (Vorgabe ±10/min). Das braucht es, weil die
+            300er-Regel, das Auszählen über 6 Sekunden und das über 3 Sekunden alle richtig
+            gerechnet sind und auf verschiedene Zahlen kommen. Erkannt wird auch ein
+            mitgeschriebener Rechenweg: Es zählt jede Zahl der Eingabe.
+            <em>Dass nach PQ- und QRS-Zeit nicht in Sekunden gefragt wird, sondern nur, ob sie
+            verlängert beziehungsweise verbreitert ist, ist eine Vorgabe an die Lernpakete –
+            die App erzwingt es nicht.</em></li>
+          <li><strong>Bilder lassen sich bis zum Zehnfachen vergrössern</strong> statt bis zum
+            Sechsfachen, und im Vollbild wird das Bild dafür neu in <strong>voller
+            Auflösung</strong> geladen – vorher war es schon vor dem Vergrössern auf
+            Bildschirmbreite verkleinert, und ein zehnfach vergrössertes verkleinertes Bild
+            zeigt nur noch Interpolation. Dazu Knöpfe zum Vergrössern, weil die
+            Zwei-Finger-Geste auf Windows und Mac nicht zur Verfügung steht; ohne sie wäre dort
+            jede Frage nach Zeiten unbeantwortbar. Auf einem EKG muss sich ein kleines
+            Häuschen (0,04 s) noch unterscheiden lassen.</li>
+          <li><strong>Ältere App-Fassungen überspringen die neuen Fragen</strong>, statt am
+            Paket zu scheitern – sie sehen das EKG-Kapitel dann allerdings ohne seine Fragen,
+            mit entsprechend kleinerer Punktzahl.</li>
+          <li><strong>Erinnerung:</strong> Die Vorlaufzeit steht in den Einstellungen und ist
+            unter festen Stufen zu wählen (1, 2, 4 oder 8 Wochen oder «Immer»); voreingestellt
+            sind 4 Wochen. «Immer» heisst: erinnern, sobald überhaupt ein Prüfungsdatum
+            hinterlegt ist – nicht etwa «nie». Ganz abschalten lässt sich die Erinnerung über
+            den eigenen Schalter darüber. Steht kein Termin innerhalb der Frist, wird keine Meldung geplant;
+            das Eintragen oder Verschieben einer Prüfung plant sie neu.</li>
+          <li><strong>Einrichtungsassistent:</strong> Die Navigation liegt jetzt in reinen Funktionen
+            (<code>sichtbar</code>, <code>naechster</code>, <code>voriger</code>), die Einstiegsregel läuft einmal
+            beim Aufgehen in einem <code>remember</code>. Der gewählte Schritt steht in einem
+            <code>rememberSaveable</code> und überlebt das Drehen. 37 Tests decken die Abläufe ab – genau
+            diese Schleife war vorher durch keinen davon erfasst.</li>
+          <li><strong>Dateidialoge auf dem Rechner:</strong> statt eines blockierenden <code>FileDialog</code>
+            im Hintergrund-Ablauf ein <code>AwtWindow</code> im Compose-Baum. Der bisherige Weg brach mit einer
+            nicht abgefangenen Ausnahme ab, sobald der Dialog aus einer Koroutine heraus geöffnet wurde.</li>
+          <li><strong>Zwei Zufallskennungen, keine Namen:</strong> eine je Installation (damit die
+            Plattformanteile stimmen) und eine je Person in <code>analytik.json</code> im privaten
+            App-Ordner des eigenen Google Drive (damit ein Mensch mit Handy und PC nicht als zwei zählt).
+            Treffen zwei Geräte aufeinander, gewinnt die ältere Kennung; die abgelöste wird dem Server
+            als Zusammenlegung gemeldet.</li>
+          <li><strong>Der Widerspruch wandert mit</strong> – in derselben Datei und mit Zeitstempel.
+            Er gilt der Person, nicht dem Gerät. Das Abschalten löst auf dem Server ein Löschen aus; damit
+            ist die Auskunfts- und Löschpflicht ein Schalter in der App und keine E-Mail an den Betreiber.</li>
+          <li><strong>Sitzungen:</strong> gezählt wird Vordergrundzeit. Unter 10 Sekunden zählt nicht
+            (Fehlstart), über 4 Stunden wird gedeckelt (Messfehler), bis 2 Minuten im Hintergrund läuft die
+            Sitzung weiter, 30 Minuten ohne Eingabe beenden sie – rückwirkend auf die letzte Eingabe.
+            Ein Fenster, das auf dem PC über Nacht offen steht, erzeugt damit keine Sitzung von vierzehn Stunden.</li>
+          <li><strong>Gesendet wird höchstens stündlich</strong> und nur, wenn etwas anliegt; die Warteschlange
+            fasst 150 Ereignisse und wirft im Überlauf die ältesten weg. Fehler bleiben still – eine
+            Statistik, die dem Nutzer Fehlermeldungen beschert, wäre eine Zumutung.</li>
+          <li><strong>Der Vergleichssatz ist ein Median, kein Durchschnitt</strong>, und kommt erst ab fünf
+            aktiven Geräten. Zurück geht nur «mehr», «etwa» oder «weniger» –
+            nie eine Zahl und nie ein Platz.</li>
+          <li><strong>Die Lernpaket-Kennung geht nur bei Paketen aus der Klassen-Bibliothek mit</strong>
+            (deren Katalogkennung). Eigene und importierte Pakete erscheinen als <code>eigenes</code>: Ihr Titel
+            ist Inhalt des Nutzers, und «nichts aus deinen Prüfungen» gilt auch für einen Dateinamen.</li>
+          <li><strong>Die Regeln der Statistik stehen als reine Funktionen</strong> (Sitzungsdauer,
+            Pausen- und Untätigkeitsgrenze, Kennungswahl, Warteschlange) und sind mit 48 Tests
+            abgedeckt – einschliesslich der Grenzwerte, an denen sich «grösser» und «grösser
+            gleich» unterscheiden.</li>
+          <li><strong>Auf dem Server:</strong> Ratenbegrenzung je IP über einen gesalzenen Streuwert (die IP
+            selbst wird nicht abgelegt), harte Prüfung jedes Feldes, feste Listen für Plattform und Modus,
+            Rohdaten 90 Tage, Ablage ausserhalb des Web-Ordners. Die Auswertung liegt hinter eigenem
+            Passwortschutz und zeigt Zahlen ohne Kennungen und ohne Namen.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- ===================== 2.0.0 ===================== -->
+  <details class="version alt">
+    <summary class="vkopf">
+      <h2 class="vnr">2.0.0</h2>
+      <span class="vdatum">29. Oktober 2026 · Android, Windows, iPhone/iPad und Mac</span>
+    </summary>
+    <div class="vinhalt">
+    <div class="marken">
       <span class="marke m-plattform">Android</span>
       <span class="marke m-plattform">iPhone / iPad</span>
       <span class="marke m-plattform">Windows</span>
@@ -147,7 +299,8 @@
         </ul>
       </div>
     </details>
-  </div>
+    </div>
+  </details>
 
   <!-- ===================== 1.9.0 ===================== -->
   <details class="version alt">

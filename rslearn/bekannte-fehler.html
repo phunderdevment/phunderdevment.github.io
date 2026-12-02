@@ -22,11 +22,13 @@
   .marke{font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
     border-radius:999px;padding:3px 11px;white-space:nowrap}
   .m-offen{background:#fdf0cf;color:#6b4900}
+  .m-wartet{background:#fdf0cf;color:#6b4900}
   .m-arbeit{background:var(--soft);color:var(--petrol)}
   .m-behoben{background:#e2f1ea;color:#1f7f55}
   .m-plattform{background:var(--soft);color:var(--muted)}
   @media (prefers-color-scheme:dark){
     .m-offen{background:#3a2f0e;color:#f0c24a}
+    .m-wartet{background:#3a2f0e;color:#f0c24a}
     .m-arbeit{background:#15363e;color:#7cc3d1}
     .m-behoben{background:#122b22;color:#6fcfa5}
     .m-plattform{background:#16272b;color:var(--muted)}
@@ -65,7 +67,7 @@
 <main><div class="wrap legal">
 
   <h1>Bekannte Fehler</h1>
-  <p class="stand">Stand: 28. Oktober 2026</p>
+  <p class="stand">Stand: Dezember 2026</p>
 
   <p>Hier siehst du, welche Fehler bereits gemeldet wurden und woran gearbeitet wird. Fällt dir etwas auf, das hier nicht steht, melde es bitte – in der App über das Melde-Symbol oder mit dem Knopf hier:</p>
   <p class="melden-cta">
@@ -83,6 +85,63 @@
   <p>Zurzeit ist nichts offen. Gemeldete Fehler erscheinen hier, sobald sie bestätigt sind.</p>
 
   <h2>Behoben</h2>
+
+  <div class="eintrag">
+    <div class="kopf">
+      <span class="marke m-behoben">Behoben in 2.1.0</span>
+      <span class="marke m-plattform">Android</span>
+      <span class="marke m-wartet">iPhone / iPad · Prüfung ausstehend</span>
+      <span class="marke m-plattform">Windows</span>
+      <span class="marke m-plattform">Mac</span>
+    </div>
+    <h3>Der Einrichtungsassistent lief im Kreis und liess sich nicht beenden</h3>
+    <p>Nach dem Schritt zur KI-Bewertung sprang der Assistent zurück auf «Zugang zur Klassen-Bibliothek»
+      – und von dort wieder nach vorn, ohne je zum Schluss zu kommen. Ob man bei der KI-Frage Ja oder
+      Nein wählte, spielte keine Rolle. Betroffen war, wer <b>keinen vollständigen Bibliothekszugang</b>
+      hinterlegt hatte – deshalb lief es auf dem Handy desselben Nutzers und auf dem Tablet nicht.</p>
+    <p>Die Ursache: Der Assistent hat eine Einstiegsregel – «steht ‚Fertig‘ gemerkt, ist davor aber
+      noch etwas offen, beginne beim ersten offenen Schritt». Gedacht ist sie für den Moment des Aufgehens.
+      Angewendet wurde sie bei <em>jeder</em> Neuzeichnung des Bildschirms: «Weiter» auf dem vorletzten Schritt
+      merkte «Fertig», die nächste Neuzeichnung las «Fertig» und warf zurück.</p>
+    <p>Seit 2.1.0 fällt diese Entscheidung einmal beim Aufgehen. Die Navigation selbst liegt in reinen
+      Funktionen, die mit 37 Tests abgedeckt sind – genau diese Schleife war vorher durch keinen davon erfasst.</p>
+    <p>Gemeldet wurde der Fehler von einem Android-Tablet. Der betroffene Code ist aber für alle
+      Plattformen derselbe, deshalb stehen hier alle vier – auf Windows und Mac entfällt nur der
+      Schritt zu den Erinnerungen, den es dort nicht gibt.</p>
+    <p class="umgehung"><b>Was zu tun ist</b>Nichts. Wer in 2.0.0 festhängt: Das Update beendet es. Alles, was
+      im Assistenten bereits eingetragen wurde, ist gespeichert – gespeichert wird dort nach jedem Schritt,
+      nicht am Schluss.</p>
+  </div>
+
+  <div class="eintrag">
+    <div class="kopf">
+      <span class="marke m-behoben">Behoben in 2.1.0</span>
+      <span class="marke m-plattform">Android</span>
+    </div>
+    <h3>«Einrichtung überspringen» lag hinter der Navigationsleiste</h3>
+    <p>Auf Geräten mit einer Leiste am unteren Bildschirmrand – vor allem Tablets – war der Knopf zum
+      Überspringen halb verdeckt und liess sich nicht antippen. Zusammen mit dem Fehler oben hiess das:
+      Der Assistent liess sich weder beenden noch überspringen.</p>
+    <p>Seit 2.1.0 hält der Assistent den vom System beanspruchten Rand frei.</p>
+    <p class="umgehung"><b>Was zu tun ist</b>Nichts.</p>
+  </div>
+
+  <div class="eintrag">
+    <div class="kopf">
+      <span class="marke m-behoben">Behoben in 2.1.0</span>
+      <span class="marke m-plattform">Windows</span>
+      <span class="marke m-plattform">Mac</span>
+    </div>
+    <h3>Eigene Lernpakete liessen sich am Rechner nicht laden</h3>
+    <p>Wer unter «Lernpaket hinzufügen» eine Datei vom eigenen Rechner wählen wollte – also ein
+      Paket, das nicht aus der Bibliothek stammt –, bekam statt des Dateifensters einen Abbruch. Dasselbe
+      galt für das Exportieren eines Lernpakets.</p>
+    <p>Die Ursache: Das Dateifenster wurde auf einem Weg geöffnet, der die App anhält, während es offen ist.
+      Aus dem Hintergrund-Ablauf heraus führte das zu einer nicht abgefangenen Ausnahme. Seit 2.1.0 laufen
+      beide Dialoge auf dem von JetBrains dafür vorgesehenen Weg.</p>
+    <p class="umgehung"><b>Was zu tun ist</b>Nichts. Wer bis dahin eigene Pakete am Rechner braucht: Über den
+      Datenabgleich kommen Pakete vom Handy auch auf den PC.</p>
+  </div>
 
   <div class="eintrag">
     <div class="kopf">
