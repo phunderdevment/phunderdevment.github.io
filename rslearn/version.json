@@ -1,6 +1,6 @@
 {
   "android": {
-    "neusteVersion": "2.1.0",
+    "neusteVersion": "2.2.0",
     "mindestVersion": "2.0.0",
     "link": "https://play.google.com/store/apps/details?id=ch.rslearn.medi"
   },
@@ -10,12 +10,12 @@
     "link": "https://www.phunderdevment.ch/rslearn/"
   },
   "desktop": {
-    "neusteVersion": "2.1.0",
+    "neusteVersion": "2.2.0",
     "mindestVersion": "2.0.0",
     "link": "https://bibliothek.phunderdevment.ch/pc/",
-    "datei": "https://bibliothek.phunderdevment.ch/pc/dateien/RS-Learn-medi-2.1.0.msi",
-    "sha256": "a930e2495d8f550b0077856ce9517b86bc74f8e545f8663d60835f51f7748cc9"
+    "datei": "https://bibliothek.phunderdevment.ch/pc/dateien/RS-Learn-medi-2.2.0.msi",
+    "sha256": "d81338da191a152f42ae6c1d6358caba85f93906164c0b35dadfc555298d9754"
   },
-  "hinweis": "Neu: RS:Learn@medi ist bereit für EKG-Fragen – die EKG-Lernpakete folgen in der Bibliothek. Dazu «Dein Jahr mit RS:Learn@medi» und diverse Fehlerbehebungen.",
+  "hinweis": "Neu: «Dein Jahr mit RS:Learn@medi» als eigene Seite in den Einstellungen. Dazu kleine Verbesserungen und eine Fehlerbehebung.",
   "infoUrl": "https://www.phunderdevment.ch/rslearn/releasenotes.html"
 }
