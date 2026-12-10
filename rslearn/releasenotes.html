@@ -102,18 +102,68 @@
 <main><div class="wrap legal">
 
   <h1>Release Notes</h1>
-  <p class="stand">Stand: 5. Dezember 2026 · aktuelle Version 2.1.0</p>
+  <p class="stand">Stand: 10. Dezember 2026 · aktuelle Version 2.2.0 · für iPhone und iPad noch in der Prüfung bei Apple</p>
 
   <p>Was sich mit jeder Version geändert hat. Zuoberst steht jeweils das Wichtigste in Alltagssprache – die technischen Einzelheiten lassen sich darunter aufklappen, wer mag.</p>
 
-  <!-- ===================== 2.1.0 ===================== -->
+  <!-- ===================== 2.2.0 ===================== -->
   <div class="version aktuell">
     <div class="vkopf">
-      <h2 class="vnr">2.1.0</h2>
-      <span class="vdatum">Android, iPhone, iPad, Windows und Mac · 4. Dezember 2026</span>
+      <h2 class="vnr">2.2.0</h2>
+      <span class="vdatum">Android, iPhone, iPad, Windows und Mac · 10. Dezember 2026</span>
     </div>
     <div class="marken">
       <span class="marke m-aktuell">Aktuell</span>
+      <span class="marke m-plattform">Android</span>
+      <span class="marke m-wartet">iPhone / iPad · in der Prüfung bei Apple</span>
+      <span class="marke m-plattform">Windows</span>
+      <span class="marke m-plattform">Mac</span>
+    </div>
+
+    <div class="wichtig">
+      <h3>Das Wichtigste</h3>
+      <ul class="punkte">
+        <li><b>«Dein Jahr mit RS:Learn@medi» hat eine eigene Seite.</b>
+          Bisher stand es zuunterst unter <em>Info &amp; Rechtliches</em>. Jetzt hat es eine eigene Zeile in den
+          Einstellungen – und ist vom ersten Tag an da, nicht erst ab dem fünften App-Start. Der Schalter für die
+          anonymen Nutzungszahlen bleibt bei <em>Info &amp; Rechtliches</em>.</li>
+        <li><b>Freundlichere Lernzeit.</b>
+          Wer erst kurz gelernt hat, liest «weniger als 1 Minute» statt «noch zu wenig».</li>
+        <li><b>Klarer, warum ein Vergleich fehlt.</b>
+          Gibt es noch keinen Vergleich mit den anderen, steht jetzt da, weshalb: weil noch zu wenige mitmachen
+          oder weil die Nutzungszahlen aus sind.</li>
+        <li><b>Gründlich aufgeräumt.</b>
+          Am Lernen, an den Prüfungen und am Aussehen ändert sich sonst nichts. Der Unterbau ist für die nächsten
+          Funktionen vorbereitet.</li>
+      </ul>
+    </div>
+
+    <details class="technik">
+      <summary>Technische Einzelheiten</summary>
+      <div class="inhalt">
+        <ul>
+          <li>Android <code>versionCode</code> 18, iOS <code>CURRENT_PROJECT_VERSION</code> 18. Die Mindestversionen bleiben unverändert (2.0.0).</li>
+          <li><strong>Ein seltener Fehler bei den Nutzungszahlen ist behoben.</strong> Folgten zwei Änderungen dicht
+            aufeinander, konnte ein veralteter Stand der Warteschlange gespeichert werden – im ungünstigen Fall
+            wurde ein Ereignis doppelt gezählt oder ging verloren.</li>
+          <li>380 Tests statt 333. Neu sind unter anderem Fixpunkte, die Zeichen für Zeichen festhalten, wie
+            Fortschritt und Einstellungen gespeichert werden.</li>
+          <li>Vier lange Bildschirme in benannte Stücke gegliedert, unbenutzter Code entfernt.</li>
+          <li>In <em>Info &amp; Rechtliches</em> steht neu «Erstellt mit Hilfe von KI-Tools · PhunderDevment».</li>
+          <li>iPhone/iPad: gebaut mit Xcode 27.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- ===================== 2.1.0 ===================== -->
+  <details class="version alt">
+    <summary class="vkopf">
+      <h2 class="vnr">2.1.0</h2>
+      <span class="vdatum">4. Dezember 2026 · Android, Windows, iPhone/iPad und Mac</span>
+    </summary>
+    <div class="vinhalt">
+    <div class="marken">
       <span class="marke m-plattform">Android</span>
       <span class="marke m-plattform">iPhone / iPad</span>
       <span class="marke m-plattform">Windows</span>
@@ -256,7 +306,8 @@
         </ul>
       </div>
     </details>
-  </div>
+    </div>
+  </details>
 
   <!-- ===================== 2.0.0 ===================== -->
   <details class="version alt">
